@@ -35,6 +35,12 @@ test_*.py                    sanity checks for the variable-depth / routed model
                              (test_convlstm_window.py needs a trained precipitation checkpoint)
 ```
 
+## ConvLSTM backbone (Appendix B)
+`pilot_weather.py` (precipitation) and `pilot_mmnist.py` (Moving MNIST) train the short-horizon
+ConvLSTM models of Appendix B. `run_convlstm_appendix.sh` lists the commands, and
+`python scripts/collect_convlstm_appendix.py` rebuilds the table, the learned schedules and the
+48 h / 72 h history runs from `results/pilot_*.json`.
+
 ## Environment
 Python 3.10+, PyTorch 2.x (tested with 2.10 + CUDA 12.8), numpy, h5py, matplotlib.
 
