@@ -1,0 +1,497 @@
+{
+  "table_1": {
+    "caption": "Precipitation nowcasting (4-hour lead time, L = 6). Mean ± seed standard deviation (sample std, n−1) over n seeds (3 unless n_seeds says 2). Cost in layer-steps (sum of encode depths + one decode step at depth 6), with the percentage of the 36-hour full-depth model (60 layer-steps). All windows are scored on the same aligned test targets (15,721 samples). CSI thresholds in mm/h.",
+    "rows": [
+      {
+        "window": "12 h",
+        "depth": "full (6)",
+        "n_seeds": 2,
+        "cost_layer_steps": 24,
+        "cost_pct": 40,
+        "mse": {
+          "mean": 0.2825,
+          "std": 0.0009
+        },
+        "mae": {
+          "mean": 0.0916,
+          "std": 0.0091
+        },
+        "csi@0.5": {
+          "mean": 0.4097,
+          "std": 0.0066
+        },
+        "csi@2": {
+          "mean": 0.3497,
+          "std": 0.0024
+        },
+        "csi@5": {
+          "mean": 0.2295,
+          "std": 0.0028
+        },
+        "csi@10": {
+          "mean": 0.105,
+          "std": 0.0015
+        }
+      },
+      {
+        "window": "12 h",
+        "depth": "uniform 3",
+        "n_seeds": 2,
+        "cost_layer_steps": 15,
+        "cost_pct": 25,
+        "mse": {
+          "mean": 0.2906,
+          "std": 0.0017
+        },
+        "mae": {
+          "mean": 0.0908,
+          "std": 0.0066
+        },
+        "csi@0.5": {
+          "mean": 0.4001,
+          "std": 0.0022
+        },
+        "csi@2": {
+          "mean": 0.3322,
+          "std": 0.0065
+        },
+        "csi@5": {
+          "mean": 0.2154,
+          "std": 0.0101
+        },
+        "csi@10": {
+          "mean": 0.0997,
+          "std": 0.0146
+        }
+      },
+      {
+        "window": "12 h",
+        "depth": "uniform 2",
+        "n_seeds": 2,
+        "cost_layer_steps": 12,
+        "cost_pct": 20,
+        "mse": {
+          "mean": 0.3001,
+          "std": 0.0
+        },
+        "mae": {
+          "mean": 0.0875,
+          "std": 0.0007
+        },
+        "csi@0.5": {
+          "mean": 0.3855,
+          "std": 0.0023
+        },
+        "csi@2": {
+          "mean": 0.3162,
+          "std": 0.0051
+        },
+        "csi@5": {
+          "mean": 0.203,
+          "std": 0.0042
+        },
+        "csi@10": {
+          "mean": 0.0949,
+          "std": 0.0039
+        }
+      },
+      {
+        "window": "12 h",
+        "depth": "AdDepth",
+        "n_seeds": 2,
+        "cost_layer_steps": 14,
+        "cost_pct": 23,
+        "mse": {
+          "mean": 0.2808,
+          "std": 0.0004
+        },
+        "mae": {
+          "mean": 0.0853,
+          "std": 0.0013
+        },
+        "csi@0.5": {
+          "mean": 0.4109,
+          "std": 0.0024
+        },
+        "csi@2": {
+          "mean": 0.3462,
+          "std": 0.0022
+        },
+        "csi@5": {
+          "mean": 0.2296,
+          "std": 0.0092
+        },
+        "csi@10": {
+          "mean": 0.1028,
+          "std": 0.012
+        }
+      },
+      {
+        "window": "24 h",
+        "depth": "full (6)",
+        "n_seeds": 3,
+        "cost_layer_steps": 42,
+        "cost_pct": 70,
+        "mse": {
+          "mean": 0.2889,
+          "std": 0.0027
+        },
+        "mae": {
+          "mean": 0.0836,
+          "std": 0.0043
+        },
+        "csi@0.5": {
+          "mean": 0.4005,
+          "std": 0.0063
+        },
+        "csi@2": {
+          "mean": 0.338,
+          "std": 0.0028
+        },
+        "csi@5": {
+          "mean": 0.2206,
+          "std": 0.0029
+        },
+        "csi@10": {
+          "mean": 0.0969,
+          "std": 0.0021
+        }
+      },
+      {
+        "window": "24 h",
+        "depth": "uniform 3",
+        "n_seeds": 3,
+        "cost_layer_steps": 24,
+        "cost_pct": 40,
+        "mse": {
+          "mean": 0.2919,
+          "std": 0.0036
+        },
+        "mae": {
+          "mean": 0.0863,
+          "std": 0.0018
+        },
+        "csi@0.5": {
+          "mean": 0.3978,
+          "std": 0.0021
+        },
+        "csi@2": {
+          "mean": 0.3278,
+          "std": 0.0062
+        },
+        "csi@5": {
+          "mean": 0.2151,
+          "std": 0.0038
+        },
+        "csi@10": {
+          "mean": 0.1056,
+          "std": 0.0024
+        }
+      },
+      {
+        "window": "24 h",
+        "depth": "uniform 2",
+        "n_seeds": 3,
+        "cost_layer_steps": 18,
+        "cost_pct": 30,
+        "mse": {
+          "mean": 0.3011,
+          "std": 0.0004
+        },
+        "mae": {
+          "mean": 0.0896,
+          "std": 0.0009
+        },
+        "csi@0.5": {
+          "mean": 0.3824,
+          "std": 0.0032
+        },
+        "csi@2": {
+          "mean": 0.3134,
+          "std": 0.0021
+        },
+        "csi@5": {
+          "mean": 0.202,
+          "std": 0.0031
+        },
+        "csi@10": {
+          "mean": 0.0978,
+          "std": 0.011
+        }
+      },
+      {
+        "window": "24 h",
+        "depth": "AdDepth",
+        "n_seeds": 3,
+        "cost_layer_steps": 17,
+        "cost_pct": 28,
+        "mse": {
+          "mean": 0.2847,
+          "std": 0.0012
+        },
+        "mae": {
+          "mean": 0.0853,
+          "std": 0.005
+        },
+        "csi@0.5": {
+          "mean": 0.4074,
+          "std": 0.0043
+        },
+        "csi@2": {
+          "mean": 0.3431,
+          "std": 0.0032
+        },
+        "csi@5": {
+          "mean": 0.2271,
+          "std": 0.0026
+        },
+        "csi@10": {
+          "mean": 0.0989,
+          "std": 0.0111
+        }
+      },
+      {
+        "window": "36 h",
+        "depth": "full (6)",
+        "n_seeds": 3,
+        "cost_layer_steps": 60,
+        "cost_pct": 100,
+        "mse": {
+          "mean": 0.3137,
+          "std": 0.027
+        },
+        "mae": {
+          "mean": 0.1045,
+          "std": 0.0089
+        },
+        "csi@0.5": {
+          "mean": 0.3703,
+          "std": 0.032
+        },
+        "csi@2": {
+          "mean": 0.2987,
+          "std": 0.0402
+        },
+        "csi@5": {
+          "mean": 0.1734,
+          "std": 0.0462
+        },
+        "csi@10": {
+          "mean": 0.0556,
+          "std": 0.0549
+        }
+      },
+      {
+        "window": "36 h",
+        "depth": "uniform 3",
+        "n_seeds": 2,
+        "cost_layer_steps": 33,
+        "cost_pct": 55,
+        "mse": {
+          "mean": 0.3084,
+          "std": 0.0007
+        },
+        "mae": {
+          "mean": 0.1069,
+          "std": 0.0041
+        },
+        "csi@0.5": {
+          "mean": 0.37,
+          "std": 0.0012
+        },
+        "csi@2": {
+          "mean": 0.3101,
+          "std": 0.0047
+        },
+        "csi@5": {
+          "mean": 0.1809,
+          "std": 0.0023
+        },
+        "csi@10": {
+          "mean": 0.0772,
+          "std": 0.0018
+        }
+      },
+      {
+        "window": "36 h",
+        "depth": "uniform 2",
+        "n_seeds": 2,
+        "cost_layer_steps": 24,
+        "cost_pct": 40,
+        "mse": {
+          "mean": 0.3012,
+          "std": 0.0008
+        },
+        "mae": {
+          "mean": 0.0926,
+          "std": 0.0054
+        },
+        "csi@0.5": {
+          "mean": 0.3843,
+          "std": 0.0006
+        },
+        "csi@2": {
+          "mean": 0.3131,
+          "std": 0.0009
+        },
+        "csi@5": {
+          "mean": 0.1984,
+          "std": 0.0014
+        },
+        "csi@10": {
+          "mean": 0.0895,
+          "std": 0.0001
+        }
+      },
+      {
+        "window": "36 h",
+        "depth": "AdDepth",
+        "n_seeds": 3,
+        "cost_layer_steps": 33.3,
+        "cost_pct": 56,
+        "mse": {
+          "mean": 0.288,
+          "std": 0.0102
+        },
+        "mae": {
+          "mean": 0.0859,
+          "std": 0.0047
+        },
+        "csi@0.5": {
+          "mean": 0.4053,
+          "std": 0.0107
+        },
+        "csi@2": {
+          "mean": 0.3358,
+          "std": 0.0126
+        },
+        "csi@5": {
+          "mean": 0.2208,
+          "std": 0.0103
+        },
+        "csi@10": {
+          "mean": 0.1002,
+          "std": 0.0064
+        }
+      }
+    ],
+    "interpretation": "AdDepth has the lowest MSE at every history length (0.2808 at 12 h, 0.2847 at 24 h, 0.2880 at 36 h) while using 23–56% of the 36 h full-depth cost, and it is at or near the best on CSI at the light-rain thresholds (0.5 and 2 mm/h). Its advantage over full depth grows with the window: 0.6% lower MSE at 12 h, 1.5% at 24 h and 8% at 36 h. Full depth gets worse and less stable as history lengthens; at 36 h its seeds range from 0.284 to 0.337 (it needed gradient clipping to train at all), so the 36 h gap reflects training instability as much as accuracy. Uniform-depth models are stable but consistently worse than AdDepth at similar or higher cost (e.g. uniform 2 at 24 h: 0.3011 vs 0.2847 at comparable cost). At the heavy-rain thresholds (5 and 10 mm/h) AdDepth matches full depth within seed noise rather than beating it, and uniform 3 has the best CSI@10 at 24 h. Across all models, the 12 h window gives the best accuracy, so longer history mostly adds difficulty rather than useful signal at this lead time."
+  },
+  "table_2": {
+    "caption": "Learned AdDepth depth schedules (one per seed, encode positions oldest to newest) and inference costs under different history window lengths. Relative cost is with respect to the 36-hour full-depth model (60 layer-steps).",
+    "rows": [
+      {
+        "window": "12 h",
+        "input_steps": 3,
+        "learned_schedule_per_seed": [
+          [
+            1,
+            1,
+            6
+          ],
+          [
+            1,
+            1,
+            6
+          ]
+        ],
+        "layer_steps_per_seed": [
+          14,
+          14
+        ],
+        "layer_steps": 14,
+        "relative_cost_pct": 23
+      },
+      {
+        "window": "24 h",
+        "input_steps": 6,
+        "learned_schedule_per_seed": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            6
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            6
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            6
+          ]
+        ],
+        "layer_steps_per_seed": [
+          17,
+          17,
+          17
+        ],
+        "layer_steps": 17,
+        "relative_cost_pct": 28
+      },
+      {
+        "window": "36 h",
+        "input_steps": 9,
+        "learned_schedule_per_seed": [
+          [
+            1,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            3,
+            6
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6
+          ],
+          [
+            1,
+            1,
+            1,
+            6,
+            5,
+            6,
+            1,
+            1,
+            6
+          ]
+        ],
+        "layer_steps_per_seed": [
+          46,
+          20,
+          34
+        ],
+        "layer_steps": 33.3,
+        "relative_cost_pct": 56
+      }
+    ],
+    "interpretation": "At 12 h and 24 h every seed keeps the recency warm start [1,…,1,6]: only the most recent input step gets the full six layers, which costs 14 and 17 layer-steps (23% and 28%). At 36 h the router moves away from the warm start in two of three seeds, adding depth to middle positions ([1,5,5,5,5,5,5,3,6] and [1,1,1,6,5,6,1,1,6]) while keeping the newest step at full depth; the third seed stays at [1,…,1,6] and is the least accurate of the three. Cost therefore grows sub-linearly with the window and stays far below full depth. Because the schedule did not move at 12 h and 24 h, these rows show that the recency prior is kept, not that it is discovered. Separate evidence of discovery comes from a 12 h run started at depth 1 everywhere with budget λ = 2e-4 (no recency prior): it learned [1,2,5] and [3,3,6], both deepest at the newest step, and reached MSE 0.2817 ± 0.0015 (2 seeds)."
+  },
+  "notes": [
+    "Windows are 12/24/36 h (3/6/9 input steps of 8 half-hour frames); no 48 h or 72 h runs exist.",
+    "24 h rows are the existing 3-seed models re-evaluated on the aligned (align_window 9) test set.",
+    "36 h runs use gradient clipping 1.0; unclipped 36 h runs were unstable and are excluded.",
+    "Sources: results/bench_precip_pr_*_w3_*, results/bench_precip_pr_*_w9c_*, results/precip_w6_align9_{a,b}.json."
+  ]
+}

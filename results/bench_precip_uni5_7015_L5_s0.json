@@ -1,0 +1,25 @@
+{
+  "dataset": "precip",
+  "mode": "deep",
+  "encode_depths": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "compute_frac": 1.0,
+  "test_mse": 0.28552373460593183,
+  "best_val": 0.38164613830171046,
+  "crop": [
+    128,
+    128
+  ],
+  "window": 6,
+  "params_M": 6.62836,
+  "minutes": 1168.9896811246872,
+  "batches_to_best": 42799,
+  "epochs_trained": 11,
+  "min_per_epoch": 106.27178919315338
+}

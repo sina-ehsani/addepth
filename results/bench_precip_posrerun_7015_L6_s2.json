@@ -1,0 +1,34 @@
+{
+  "dataset": "precip",
+  "mode": "routed",
+  "encode_depths": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    6
+  ],
+  "compute_frac": 0.40476191611517043,
+  "test_mse": 0.28599831490115585,
+  "best_val": 0.3831883186848113,
+  "crop": [
+    128,
+    128
+  ],
+  "window": 6,
+  "params_M": 8.079404,
+  "minutes": 1001.4013594071071,
+  "batches_to_best": 12399,
+  "epochs_trained": 5,
+  "min_per_epoch": 200.2802718814214,
+  "depth_profile": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    6.0
+  ],
+  "mean_depth": 1.833333412806193
+}

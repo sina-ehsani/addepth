@@ -1,0 +1,20 @@
+{
+  "dataset": "taxibj",
+  "mode": "deep",
+  "encode_depths": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "compute_frac": 1.0,
+  "test_mse": 0.00026149092792322683,
+  "best_val": 0.0002028109626432221,
+  "window": 4,
+  "horizon": 4,
+  "params_M": 5.109762,
+  "minutes": 331.403675921758,
+  "batches_to_best": 39799,
+  "epochs_trained": 50,
+  "min_per_epoch": 6.62807351843516
+}

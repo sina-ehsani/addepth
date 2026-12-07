@@ -1,0 +1,43 @@
+{
+  "dataset": "precip",
+  "mode": "deep",
+  "encode_depths": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "compute_frac": 1.0,
+  "test_mse": 0.4753895259634865,
+  "best_val": 0.6335487818793225,
+  "crop": [
+    128,
+    128
+  ],
+  "window": 9,
+  "params_M": 8.079368,
+  "minutes": 431.60245012839636,
+  "batches_to_best": 3199,
+  "epochs_trained": 3,
+  "min_per_epoch": 143.86748337613213,
+  "cell": "stlstm",
+  "align_window": 9,
+  "layer_steps": 60,
+  "extra": {
+    "mse": 0.47538952938617546,
+    "mae": 0.16201646252447666,
+    "ssim": 0.5316172947630947,
+    "ssim_data_range": 10.0,
+    "csi": {
+      "0.5": 0.0,
+      "2.0": 0.0,
+      "5.0": 0.0,
+      "10.0": 0.0
+    }
+  }
+}

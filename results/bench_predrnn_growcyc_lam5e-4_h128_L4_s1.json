@@ -1,0 +1,37 @@
+{
+  "mode": "routed",
+  "encode_depths": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "compute_frac": 0.8000000178813934,
+  "test_mse_perpixel": 0.014036957681179046,
+  "test_mse_openstl": 57.495378662109374,
+  "best_val": 0.014101940140128135,
+  "params_M": 20.363305,
+  "minutes": 2325.968176007271,
+  "batches_to_best": 32199,
+  "epochs_trained": 100,
+  "min_per_epoch": 23.25968176007271,
+  "depth_profile": [
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+  ],
+  "mean_depth": 2.4000001430511473
+}
